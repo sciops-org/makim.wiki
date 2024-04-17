@@ -1,5 +1,6 @@
 # Makim
 
+- **Documentation**: https://osl-incubator.github.io/makim
 - **License**: BSD 3 Clause: https://github.com/osl-incubator/makim/blob/main/LICENSE
 - **Code of Conduct**: https://github.com/osl-incubator/makim/blob/main/CODE_OF_CONDUCT.md
 
