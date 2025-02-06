@@ -6,7 +6,7 @@
 
 ---
 
-## Project Idea 1: Adding Pipeline Support to Makim and Change from dependencies to hooks
+## Project Idea 1: Adding Pipeline Support
 
 ### Abstract
 
@@ -49,7 +49,6 @@ support.
 
 ### Tasks
 
-- https://github.com/osl-incubator/makim/issues/75
 - https://github.com/osl-incubator/makim/issues/26
 
 ### Expected Outcomes
