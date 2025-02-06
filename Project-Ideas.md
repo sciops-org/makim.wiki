@@ -44,8 +44,7 @@ The core objectives of this project are as follows:
 
 ### Current State
 
-Makim is very well structured in order to allow the inclusion of the pipelines
-support.
+Currently, Makim has support for tasks, scheduled tasks, hooks, task dependencies, etc
 
 ### Tasks
 
@@ -53,25 +52,35 @@ support.
 
 ### Expected Outcomes
 
-- Support for pipelines with Makim
-- The package on conda-forge should be updated
-- The creation of a blog post about pipelines with Makim
-- Documentation should be updated
-- Add the correspondent tests (unit test, and smoke tests) on CI
+- Support for pipelines
+  - `makim pipeline run`
+  - `makim pipeline show`
+- Updates to the following files:
+  - src/sugar/cli.py
+  - src/sugar/schema.json
+  - src/sugar/core.py
+- Creation of a new extension file:
+  - src/sugar/extensions/swarm.py
+- Comprehensive documentation and tests for all new commands.
+- Blog post about Makim pipelines
 
 ### Details
 
 - Prerequisites:
-    - Python
-    - Object-oriented programming (OOP)
-    - YAML
-    - basic concepts about pipelines between commands
+  - Hard Skills:
+    - Python (intermediate to advanced level)
+    - Command-line interface development (basic level)
+    - JSON schema understanding
+    - Basic concepts about pipelines between commands
+  - Soft Skills:
+    - Problem-solving
+    - Code documentation
+    - Collaboration through GitHub
 - Expected Time: 350 hours
+- Complexity: Medium
 - Potential Mentor(s): Ivan Ogasawara, Sandro Loch
 
 ### References
 
 - https://www.gnu.org/software/bash/manual/html_node/Pipelines.html
 - https://airflow.apache.org/docs/apache-airflow/stable/index.html
-- https://www.mkdocs.org/
-- https://squidfunk.github.io/mkdocs-material/
