@@ -56,11 +56,12 @@ Currently, Makim has support for tasks, scheduled tasks, hooks, task dependencie
   - `makim pipeline run`
   - `makim pipeline show`
 - Updates to the following files:
-  - src/sugar/cli.py
-  - src/sugar/schema.json
-  - src/sugar/core.py
-- Creation of a new extension file:
-  - src/sugar/extensions/swarm.py
+  - src/makim/cli/`__init__.py`
+  - src/makim/schema.json
+  - src/makim/core.py
+- Creation of a new files:
+  - src/makim/cli/pipelines.py (ref: src/makim/cli/cron_handlers.py)
+  - src/makim/pipelines.py (ref: src/makim/scheduler.py)
 - Comprehensive documentation and tests for all new commands.
 - Blog post about Makim pipelines
 
