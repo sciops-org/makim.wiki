@@ -79,7 +79,7 @@ Currently, Makim has support for tasks, scheduled tasks, hooks, task dependencie
     - Collaboration through GitHub
 - Expected Time: 350 hours
 - Complexity: Medium
-- Potential Mentor(s): Ivan Ogasawara, Sandro Loch
+- Potential Mentor(s): Ivan Ogasawara, Abhijeet Saroha, Sandro Loch
 
 ### References
 
