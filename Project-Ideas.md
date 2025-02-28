@@ -19,26 +19,22 @@ defining, running, and visualizing pipelines within Makim configuration files.
 
 The core objectives of this project are as follows:
 
-1. **Change from dependencies to hooks:** Instead of dependencies that just
-   define pre-run targets, hooks would allow pre-run (setup) and post-run
-   (teardown).
-
-2. **Pipeline Definition:** Extend Makim configuration file (YAML format) to
+1. **Pipeline Definition:** Extend Makim configuration file (YAML format) to
    include a dedicated section for defining pipelines. Pipelines will consist of
    a sequence of steps, where each step can be associated with any existing
    Makim target.
 
-3. **Pipeline Execution:** Implement a pipeline execution mechanism within
+2. **Pipeline Execution:** Implement a pipeline execution mechanism within
    Makim, allowing users to run defined pipelines using a simple command-line
    interface. Pipelines should support both linear and branching flows, enabling
    complex task orchestration.
 
-4. **Pipeline Visualization:** Integrate a graph visualization tool, such as
+3. **Pipeline Visualization:** Integrate a graph visualization tool, such as
    `asciinet`, to allow users to view the structure and dependencies of defined
    pipelines. This feature will enhance transparency and aid in debugging
    complex workflows.
 
-5. **Documentation:** Update Makim's documentation to include comprehensive
+4. **Documentation:** Update Makim's documentation to include comprehensive
    guidance on defining and executing pipelines. Provide examples and best
    practices for creating efficient and maintainable pipeline configurations.
 
