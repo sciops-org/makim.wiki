@@ -115,6 +115,7 @@ Current, Makim doesn't support windows, because it relays on the library `sh` th
 ### Expected Outcomes
 
 * The project should be able to be installed on Windows.
+* Ability to be used with powershell as a backend
 * The packaging recipe on conda-forge should be updated
 * The creation of a blog post about new support
 * Documentation should be updated
